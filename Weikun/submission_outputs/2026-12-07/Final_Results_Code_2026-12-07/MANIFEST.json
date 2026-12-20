@@ -1,0 +1,428 @@
+[
+  {
+    "path": "Weikun/03_njny_commute_processing.ipynb",
+    "source_sha256": "d248dc0a9cb1e256a939e6d2a2513403757fb0afcaa260b643429933818b8204",
+    "changes": "cleared execution outputs and execution counts; replaced machine-specific paths with local external_inputs/project paths",
+    "packaged_sha256": "b5aed0937fcc2039c9d1e4de6f20af24195a61b6827e771217e5760639625f21"
+  },
+  {
+    "path": "Weikun/04_population_density.ipynb",
+    "source_sha256": "508363afa9c213b33004f9cdad2d854f10a1fca3df6d672aa819eb9ad31e8f85",
+    "changes": "cleared execution outputs and execution counts; replaced machine-specific paths with local external_inputs/project paths",
+    "packaged_sha256": "960f23bfffc43ee3b1142ffbfff67a39fed516e3168efcd3e32092ad86180abd"
+  },
+  {
+    "path": "Weikun/07_clean_real_nj_covid.ipynb",
+    "source_sha256": "05cf819f0c411ac479eb094f97a818b7e8fbeb72cfef27c51a2231f6930f92c1",
+    "changes": "cleared execution outputs and execution counts; replaced machine-specific paths with local external_inputs/project paths",
+    "packaged_sha256": "7b760a17d73d581e0a681b7018490398b0dc56efca0229707013aad83e675d3b"
+  },
+  {
+    "path": "Weikun/09_build_nj_daily_features.ipynb",
+    "source_sha256": "6da36ea29b223fe3f9ee063acdb3b66e93f52df790ba1cd4491fa3707afc7844",
+    "changes": "cleared execution outputs and execution counts; replaced machine-specific paths with local external_inputs/project paths",
+    "packaged_sha256": "b04a5f0488f725c69f7a83d8f39dff65fc201f28ff6204a217c46b18306c6f40"
+  },
+  {
+    "path": "Weikun/21_fixed60_full_feature_trajectory.ipynb",
+    "source_sha256": "28b9b25fe09b757b6461923f9ae3ad480f1dcebe9731c8be6ee364b26788ae7b",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "b9e4d8f8e61bc68344ae910a1fd1e2a1e341be1e7121a5d3dff89c35687b9f0e"
+  },
+  {
+    "path": "Weikun/24_rolling60_trajectory.ipynb",
+    "source_sha256": "d77e87940a90aab7cd1c30de73ffdd51ced6319038d0d6d4e480f07f87ffdff3",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "d454642f2735ec7c543c05a4e93327e644532b171efa372833026f335903f537"
+  },
+  {
+    "path": "Weikun/25_xgboost_rolling_trajectory.ipynb",
+    "source_sha256": "48c76a90331297874514205d68b2be49f5b413860a85e4ab4db33cb31d05d9e2",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "02fff24a792f2c21fe8574c8babb14be83f796df2c0de9d09d398834afa3a00b"
+  },
+  {
+    "path": "Weikun/26_random_forest_rolling_trajectory.ipynb",
+    "source_sha256": "08b2a6b3f066d00897ff9ac0b44e59f6f11b65bff02ffd2fc6e55e04d087e0a3",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "08b2a6b3f066d00897ff9ac0b44e59f6f11b65bff02ffd2fc6e55e04d087e0a3"
+  },
+  {
+    "path": "Weikun/27_nj_outbreak_task.ipynb",
+    "source_sha256": "0f9e9c27508b88a0d9b378b10dd9bb28354ff7cc9d13165c3b9ca23abbc6e257",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "a410f6d49c694395279271b5dc47277da87fe7d8b05551f890690040f8d7a69a"
+  },
+  {
+    "path": "Weikun/33_feature_diagnostics_2020.ipynb",
+    "source_sha256": "8961d4c60eafb9a9354c039cf5c8b9e4da31e332fb32e2d4c08912c0f3e34e09",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "61178a4c21c4d30c3972b48003b8be0a5659a76ab4f7bbd3f905e4d96a3b2001"
+  },
+  {
+    "path": "Weikun/34_three_model_complementarity.ipynb",
+    "source_sha256": "77efd1e72e0dae12720a0c6928f501d28e719bbb925885e0eedc8bc4d8e6bd62",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "8ef9e25fbc74b674eccc572ec40eb1f5c0a43a43e5d6c2f996dba03379bd3c78"
+  },
+  {
+    "path": "Weikun/35_seven_day_trajectory_sensitivity.ipynb",
+    "source_sha256": "897d259fd9392ef3e1b93fa2f60dcaed6e5a5a28839345458ff22c2cc3cc9ea3",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "553b777df8d4633f785e2af0bf91d724ef8f192a3864905a435787303659a766"
+  },
+  {
+    "path": "Weikun/36_pairwise_warning_complementarity.ipynb",
+    "source_sha256": "6787e169e6a1c838c27c560ed0e02b2118a066e651685dbc409cb12fb6813e65",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "dd89f79466651f99683eecbf94c0d94b846d4668310082ba8b2e35036df1f561"
+  },
+  {
+    "path": "Weikun/37_seven_day_outbreak_warnings.ipynb",
+    "source_sha256": "992cbeceb512cefd0506b1fcdf510f522488eb25c0674ad0d51e800b36538849",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "dc470036d915430fb569022d4073d41e5b457b42515cc4634bdc026ddd44ce1e"
+  },
+  {
+    "path": "Weikun/38_combined_warning_lead_time.ipynb",
+    "source_sha256": "d7664837673530e2e3a1ba9b18a3a8e53d014e920c274a6a02eb1c7c859f43b3",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "ef843b0ba27f526e92bef9f16298dc98af07b5baa557a2b8633ab760dd90a36a"
+  },
+  {
+    "path": "Weikun/41_frozen_random_forest_2021.ipynb",
+    "source_sha256": "4524472cc704d6876f6c24167587d94f559dd267936bcd0a8814a7c8a1a20f72",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "70a0ea5a903c32354abd3bfc80a1377b3b75a9004671f89966e2edfaf1450ea5"
+  },
+  {
+    "path": "Weikun/42_frozen_random_forest_2021_2023.ipynb",
+    "source_sha256": "802affe2b57af32216152158687cdd180c36b2a7db6507e89ab79d4ee7e9d0e4",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "ba9fc77517d492ec39a99ea084a1d39aeb02499f4668a4f1831ddaed231ba1c7"
+  },
+  {
+    "path": "Weikun/43_frozen_seir_2021_2023.ipynb",
+    "source_sha256": "1b10f41cd522aa9876bf48b82d81282461bca6f442334fef5c3de3e2cb0c941b",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "79d0285964e35fb740709d8332bbeebc5a148973f3a3c71382d6338f29fb7a07"
+  },
+  {
+    "path": "Weikun/44_seir_random_forest_comparison.ipynb",
+    "source_sha256": "8519724913dd4eed0a64e0355aec18fc4b83035821c9ff176f8cce6b05aac407",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "0a58fafd5167a5bd8279b8643446c063d61eb30233790ae52ebc5b6c1ec33a95"
+  },
+  {
+    "path": "Weikun/45_frozen_random_forest_feature_analysis.ipynb",
+    "source_sha256": "4d42aed2be76ff9ef9c2a1410ce1319d3a8e6ff1985434772012bd54794d3109",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "17ec40e42fa40b7ff941278fd925a32d98941e3f579180ddbaebec6dd1517496"
+  },
+  {
+    "path": "Weikun/46_random_forest_training_top10.ipynb",
+    "source_sha256": "4f1d27fb6a0aab0395e12ca08a71b8e7dd071304e973ba99afa7e8b07815a2f6",
+    "changes": "cleared execution outputs and execution counts",
+    "packaged_sha256": "f0185a06a49e5bd7f9f81f91d458cce5f5e6667a0d8db310e8185e918bd89a86"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/dynamic_panel_evaluation.py",
+    "source_sha256": "e84060eca82d074a3f9a4ea4c26d2dfecfe519c5d4bc1923821593bd46e2165f",
+    "changes": "none",
+    "packaged_sha256": "e84060eca82d074a3f9a4ea4c26d2dfecfe519c5d4bc1923821593bd46e2165f"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/focus_analysis.py",
+    "source_sha256": "aee6c3d3010f0f25e532fbcc813212d8d355be559eede310bbb39c3013098f8b",
+    "changes": "none",
+    "packaged_sha256": "aee6c3d3010f0f25e532fbcc813212d8d355be559eede310bbb39c3013098f8b"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/integrated_metrics.py",
+    "source_sha256": "2d48df1e25eb3494aaf7e5bc2c24d0e7a004d6e20b4452bd284d868edd76f31a",
+    "changes": "none",
+    "packaged_sha256": "2d48df1e25eb3494aaf7e5bc2c24d0e7a004d6e20b4452bd284d868edd76f31a"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/random_forest_evaluation.py",
+    "source_sha256": "4771c99a286d8475845c1d2862e762be0f77292e9ee555c9e0e15369a0e6e80a",
+    "changes": "none",
+    "packaged_sha256": "4771c99a286d8475845c1d2862e762be0f77292e9ee555c9e0e15369a0e6e80a"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/residual_moran_2021.py",
+    "source_sha256": "364ba582ffe7e821f51b2c4cabbd8017a84e3323dcaf1c18324a9789b3efbe42",
+    "changes": "none",
+    "packaged_sha256": "364ba582ffe7e821f51b2c4cabbd8017a84e3323dcaf1c18324a9789b3efbe42"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/run_2021_analysis.py",
+    "source_sha256": "9745963037bcf280b50dbf3994eb49c89bbcea132ff23b08d4060ac593dbd2a3",
+    "changes": "none",
+    "packaged_sha256": "9745963037bcf280b50dbf3994eb49c89bbcea132ff23b08d4060ac593dbd2a3"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/three_model_2021_analysis.py",
+    "source_sha256": "a0668ab79b0d8e4ec7da38cc6ff548f09009f3d886d585915206c95e5f7f768a",
+    "changes": "none",
+    "packaged_sha256": "a0668ab79b0d8e4ec7da38cc6ff548f09009f3d886d585915206c95e5f7f768a"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/warning_2021_analysis.py",
+    "source_sha256": "016c2d25819f376e45ef1b337d0a210da5e9cdca091f8c4c36a6bfabcb06d030",
+    "changes": "none",
+    "packaged_sha256": "016c2d25819f376e45ef1b337d0a210da5e9cdca091f8c4c36a6bfabcb06d030"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/support/xgboost_evaluation.py",
+    "source_sha256": "7cb26328c7c0e76036077a29841c7e65993285f00126bf3917fe91e7190bbda8",
+    "changes": "none",
+    "packaged_sha256": "7cb26328c7c0e76036077a29841c7e65993285f00126bf3917fe91e7190bbda8"
+  },
+  {
+    "path": "Weikun/feature_diagnostics_outputs/analyze_features.py",
+    "source_sha256": "65739e8977b1fa3d881cd517df61e83498e5fea454be41be10d9030fdec56ee3",
+    "changes": "none",
+    "packaged_sha256": "65739e8977b1fa3d881cd517df61e83498e5fea454be41be10d9030fdec56ee3"
+  },
+  {
+    "path": "Weikun/feature_diagnostics_outputs/feature_diagnostics_core.py",
+    "source_sha256": "bb436cef49944f4da454846de300de3ec02344082da79cb68c1c21f0013e8f3f",
+    "changes": "none",
+    "packaged_sha256": "bb436cef49944f4da454846de300de3ec02344082da79cb68c1c21f0013e8f3f"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/analyses.py",
+    "source_sha256": "e728fde0a741e099a1fc4d4a3810e442f2978de1db24ed6633f9095bcae126bb",
+    "changes": "none",
+    "packaged_sha256": "e728fde0a741e099a1fc4d4a3810e442f2978de1db24ed6633f9095bcae126bb"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/seven_day_core.py",
+    "source_sha256": "2f81137b52b60ce5fe0d7237d7940a22e83a1c414bedfaec6fc65e2013c8dfbc",
+    "changes": "none",
+    "packaged_sha256": "2f81137b52b60ce5fe0d7237d7940a22e83a1c414bedfaec6fc65e2013c8dfbc"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/warning_helpers.py",
+    "source_sha256": "49f18868299eae546f1f918476a478dac3419e53bf3fe9301d3a77db50c5abab",
+    "changes": "none",
+    "packaged_sha256": "49f18868299eae546f1f918476a478dac3419e53bf3fe9301d3a77db50c5abab"
+  },
+  {
+    "path": "Weikun/weekly_update_outputs/2026-11-14/plot_frozen_rf_final.py",
+    "source_sha256": "ffec76cc8de474fd16be261154d59d88690f5b861735ccee2b5402abb89b294a",
+    "changes": "none",
+    "packaged_sha256": "ffec76cc8de474fd16be261154d59d88690f5b861735ccee2b5402abb89b294a"
+  },
+  {
+    "path": "Weikun/weekly_update_outputs/2026-11-14/plot_omicron_decline.py",
+    "source_sha256": "109fe9688f760a87757dc99a8296c2a687bbaaae859bdf77b1acf87e392090f7",
+    "changes": "none",
+    "packaged_sha256": "109fe9688f760a87757dc99a8296c2a687bbaaae859bdf77b1acf87e392090f7"
+  },
+  {
+    "path": "Weikun/weekly_update_outputs/2026-11-14/plot_warning_rates.py",
+    "source_sha256": "152cb6e1f2ab9ba12d57197fd68393bacfa854684c2cb3f96887d404d72af727",
+    "changes": "none",
+    "packaged_sha256": "152cb6e1f2ab9ba12d57197fd68393bacfa854684c2cb3f96887d404d72af727"
+  },
+  {
+    "path": "Weikun/weekly_update_outputs/2026-11-20/plot_seir_comparison.py",
+    "source_sha256": "ac476b797d8864a798b5c918a6898de93584aa83a13eb6ca949b574b714daa9f",
+    "changes": "none",
+    "packaged_sha256": "ac476b797d8864a798b5c918a6898de93584aa83a13eb6ca949b574b714daa9f"
+  },
+  {
+    "path": "Weikun/weekly_update_outputs/2026-12-02/plot_rf_feature_analysis.py",
+    "source_sha256": "74ae4b1e51ae07c7d2df7afadf2a24e78fcb0297042744bed467b500d72b04b2",
+    "changes": "none",
+    "packaged_sha256": "74ae4b1e51ae07c7d2df7afadf2a24e78fcb0297042744bed467b500d72b04b2"
+  },
+  {
+    "path": "Weikun/weekly_update_outputs/2026-12-02/plot_rf_training_top10.py",
+    "source_sha256": "5936a630775523e2cc9667bdb4b1763adc7686aab0827c4bcc3139b877cbf15d",
+    "changes": "none",
+    "packaged_sha256": "5936a630775523e2cc9667bdb4b1763adc7686aab0827c4bcc3139b877cbf15d"
+  },
+  {
+    "path": "Weikun/fixed60_trajectory_outputs/fixed60_20261027/common_regions.csv",
+    "source_sha256": "2c53373ea2e9fe169d69985e558ea2eb5d9bd790601e4f5c56ebe60e56dfbc67",
+    "changes": "none",
+    "packaged_sha256": "2c53373ea2e9fe169d69985e558ea2eb5d9bd790601e4f5c56ebe60e56dfbc67"
+  },
+  {
+    "path": "Weikun/rolling_trajectory_outputs/inputs/2021_Gaz_zcta_national.txt",
+    "source_sha256": "04a432ca241af61dc6a0b9539a6c1e59d9a33cf0f22ccaac684916db8408adf2",
+    "changes": "none",
+    "packaged_sha256": "04a432ca241af61dc6a0b9539a6c1e59d9a33cf0f22ccaac684916db8408adf2"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/rf60_weekly_development_20261027/residual_moran/spatial_weights_knn8.csv",
+    "source_sha256": "b8bf5878ba62bf24aa19a199cfa84ee97fa75c7510041c80f25bbd864faaa1fb",
+    "changes": "none",
+    "packaged_sha256": "b8bf5878ba62bf24aa19a199cfa84ee97fa75c7510041c80f25bbd864faaa1fb"
+  },
+  {
+    "path": "Weikun/later_time_evaluation_outputs/evaluation_2021_20261101/frozen_plan.json",
+    "source_sha256": "87128e33de60d46a695218831bc02aab1f3d009c532058183a027ae195837ee2",
+    "changes": "none",
+    "packaged_sha256": "87128e33de60d46a695218831bc02aab1f3d009c532058183a027ae195837ee2"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/rf60_weekly_development_20261027/candidate_features.csv",
+    "source_sha256": "d278f6f5b4e536397ff0809676b3a0a48b155650a5d0b4e2c84eb86af68bd236",
+    "changes": "none",
+    "packaged_sha256": "d278f6f5b4e536397ff0809676b3a0a48b155650a5d0b4e2c84eb86af68bd236"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/rf60_weekly_development_20261027/model_parameters.json",
+    "source_sha256": "57abd4e108ec6282632b8f990c69306a12796469219ca9f1d8df60c19e0eb07c",
+    "changes": "none",
+    "packaged_sha256": "57abd4e108ec6282632b8f990c69306a12796469219ca9f1d8df60c19e0eb07c"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/rf60_weekly_development_20261027/training_impurity_importance.csv",
+    "source_sha256": "d5f400f644eb74e83e7747cce084af73fd0ffc0753f333a809f2452cef6a0a87",
+    "changes": "none",
+    "packaged_sha256": "d5f400f644eb74e83e7747cce084af73fd0ffc0753f333a809f2452cef6a0a87"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/rf60_weekly_development_20261027/protocol.json",
+    "source_sha256": "5a7e6a7b9b4f168d9a891e4c2e3c3c8acb8b32dc9651ed20fcc50797dd38abba",
+    "changes": "none",
+    "packaged_sha256": "5a7e6a7b9b4f168d9a891e4c2e3c3c8acb8b32dc9651ed20fcc50797dd38abba"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/rf60_weekly_development_20261027/comparison/three_model_overall.csv",
+    "source_sha256": "c904071863472ef6a4ecf3482055d51e075e4a509d79f3ac6359968fe249b519",
+    "changes": "none",
+    "packaged_sha256": "c904071863472ef6a4ecf3482055d51e075e4a509d79f3ac6359968fe249b519"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/rf60_weekly_development_20261027/comparison/residual_moran_comparison.csv",
+    "source_sha256": "d394798f1fc576865f945e0793cf47f78b1228512064b486169ba1561b7356fa",
+    "changes": "none",
+    "packaged_sha256": "d394798f1fc576865f945e0793cf47f78b1228512064b486169ba1561b7356fa"
+  },
+  {
+    "path": "Weikun/outbreak_task_outputs/case_surge_v1_20261101/warning_metrics.csv",
+    "source_sha256": "15af38626d5bc14b7c8657ae0e05101ec03b2a9b519ba6d39ef4db89a9602315",
+    "changes": "none",
+    "packaged_sha256": "15af38626d5bc14b7c8657ae0e05101ec03b2a9b519ba6d39ef4db89a9602315"
+  },
+  {
+    "path": "Weikun/outbreak_task_outputs/case_surge_v1_20261101/task_definition.json",
+    "source_sha256": "64a685d87c5f4922f434a11fdfa898ded518ecaa6255ccdff6d0382e71b31e40",
+    "changes": "none",
+    "packaged_sha256": "64a685d87c5f4922f434a11fdfa898ded518ecaa6255ccdff6d0382e71b31e40"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/frozen_rf_2020_test_2021_2023/metrics.csv",
+    "source_sha256": "ffca40280a6a263ea2bea60b58b408a7305901256f5994aaff6cd95d87c07f77",
+    "changes": "none",
+    "packaged_sha256": "ffca40280a6a263ea2bea60b58b408a7305901256f5994aaff6cd95d87c07f77"
+  },
+  {
+    "path": "Weikun/random_forest_trajectory_outputs/frozen_rf_2020_test_2021_2023/protocol.json",
+    "source_sha256": "225f30b71f00c7aa62918411b61fa6576f069f12f3a63be4ff12ea02cfd85c4f",
+    "changes": "none",
+    "packaged_sha256": "225f30b71f00c7aa62918411b61fa6576f069f12f3a63be4ff12ea02cfd85c4f"
+  },
+  {
+    "path": "Weikun/seir_outputs/frozen_2020_test_2021_2023/metrics.csv",
+    "source_sha256": "fee5dc63f52a6881052869a99184500ae64c131796225a9e7fa313adfc79cbee",
+    "changes": "none",
+    "packaged_sha256": "fee5dc63f52a6881052869a99184500ae64c131796225a9e7fa313adfc79cbee"
+  },
+  {
+    "path": "Weikun/seir_outputs/frozen_2020_test_2021_2023/protocol.json",
+    "source_sha256": "8a1636fa527aa34cdc4372006afa3b1ec165d30d7a8add059425d9231fa7b94c",
+    "changes": "none",
+    "packaged_sha256": "8a1636fa527aa34cdc4372006afa3b1ec165d30d7a8add059425d9231fa7b94c"
+  },
+  {
+    "path": "Weikun/seir_outputs/frozen_2020_sensitivity_L2_D4/metrics.csv",
+    "source_sha256": "14c038a46c8f465591865f3e5448801ea68d1b8e480608768e9aa73d70234c1a",
+    "changes": "none",
+    "packaged_sha256": "14c038a46c8f465591865f3e5448801ea68d1b8e480608768e9aa73d70234c1a"
+  },
+  {
+    "path": "Weikun/seir_outputs/frozen_2020_sensitivity_L2_D4/protocol.json",
+    "source_sha256": "ddadc4aaac199af1e02416b3d14232b6c3fa4945942c2073cebd6ce53c18b308",
+    "changes": "none",
+    "packaged_sha256": "ddadc4aaac199af1e02416b3d14232b6c3fa4945942c2073cebd6ce53c18b308"
+  },
+  {
+    "path": "Weikun/seir_outputs/frozen_2020_sensitivity_L5_D7/metrics.csv",
+    "source_sha256": "aa9ea194ae44f95dc8f17c2590031a0b1002673675e97c5f5b44625601791d7d",
+    "changes": "none",
+    "packaged_sha256": "aa9ea194ae44f95dc8f17c2590031a0b1002673675e97c5f5b44625601791d7d"
+  },
+  {
+    "path": "Weikun/seir_outputs/frozen_2020_sensitivity_L5_D7/protocol.json",
+    "source_sha256": "3256b9624997a45b994fedd3f5a18fda013a91d93bf22f2d2bb7d7ef773dde62",
+    "changes": "none",
+    "packaged_sha256": "3256b9624997a45b994fedd3f5a18fda013a91d93bf22f2d2bb7d7ef773dde62"
+  },
+  {
+    "path": "Weikun/feature_diagnostics_outputs/validation2020_20261102/group_ablation_summary.csv",
+    "source_sha256": "14b8506ef41f93660b998df2680e125fa53dd4c561b02647c429ab8dbff0fb2d",
+    "changes": "none",
+    "packaged_sha256": "14b8506ef41f93660b998df2680e125fa53dd4c561b02647c429ab8dbff0fb2d"
+  },
+  {
+    "path": "Weikun/feature_diagnostics_outputs/validation2020_20261102/training_importance_summary.csv",
+    "source_sha256": "4502167711a81598d84ad0546cdd17e3e047a995746ad4eb94dc66cfc40703f0",
+    "changes": "none",
+    "packaged_sha256": "4502167711a81598d84ad0546cdd17e3e047a995746ad4eb94dc66cfc40703f0"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/seven_day_trajectory/horizon_metrics.csv",
+    "source_sha256": "28db29df84652ff13bf5b97186bedca1bf53c4ac192bf44963dbf4bd9d4342eb",
+    "changes": "none",
+    "packaged_sha256": "28db29df84652ff13bf5b97186bedca1bf53c4ac192bf44963dbf4bd9d4342eb"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/seven_day_trajectory/matched_3_vs_7_day_paths.csv",
+    "source_sha256": "5fb20aa05740a4b6087fda2b4facce6b3384f8b1d2195f1cf223cc3a2a225b66",
+    "changes": "none",
+    "packaged_sha256": "5fb20aa05740a4b6087fda2b4facce6b3384f8b1d2195f1cf223cc3a2a225b66"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/seven_day_trajectory/protocol.json",
+    "source_sha256": "a1992cc45cc42e03025d2da273e79b2b076a5c33915240c61ba74c98b64d7872",
+    "changes": "none",
+    "packaged_sha256": "a1992cc45cc42e03025d2da273e79b2b076a5c33915240c61ba74c98b64d7872"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/seven_day_warnings/warning_horizon_metrics.csv",
+    "source_sha256": "22ccec2554f74a37816e4ace43d9b1658583380da12b9931069b8f9eca437040",
+    "changes": "none",
+    "packaged_sha256": "22ccec2554f74a37816e4ace43d9b1658583380da12b9931069b8f9eca437040"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/seven_day_warnings/protocol.json",
+    "source_sha256": "14f0f7858077c3c2e7c9d2393929d37abf2f26f035fa9eadd7c654ee70393e3d",
+    "changes": "none",
+    "packaged_sha256": "14f0f7858077c3c2e7c9d2393929d37abf2f26f035fa9eadd7c654ee70393e3d"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/combined_warning_lead/combined_warning_metrics_3_vs_7.csv",
+    "source_sha256": "0c30353070b84eaa7fc7d244bb667c979d47309485962bb283926d5c6109b0c2",
+    "changes": "none",
+    "packaged_sha256": "0c30353070b84eaa7fc7d244bb667c979d47309485962bb283926d5c6109b0c2"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/combined_warning_lead/same_detected_event_lead_comparison.csv",
+    "source_sha256": "372b2a45c79c4863c4f3de472d6795a239c6e9e26d355794681bce353e180ca9",
+    "changes": "none",
+    "packaged_sha256": "372b2a45c79c4863c4f3de472d6795a239c6e9e26d355794681bce353e180ca9"
+  },
+  {
+    "path": "Weikun/mentor_followup_outputs/2026-11-04/combined_warning_lead/protocol.json",
+    "source_sha256": "22c1f5b0ec418194e7e9a5e255256fb56de64012012163c1abb29e58f1aa51d0",
+    "changes": "none",
+    "packaged_sha256": "22c1f5b0ec418194e7e9a5e255256fb56de64012012163c1abb29e58f1aa51d0"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "notebooks": 21,
+  "python_scripts": 20,
+  "included_source_files": 71,
+  "notebook_structure": "passed",
+  "python_syntax": "passed",
+  "outputs_cleared": true,
+  "models_retrained": false,
+  "restricted_case_data_included": false
+}

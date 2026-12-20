@@ -1,0 +1,13 @@
+import fs from "node:fs/promises";
+import {Presentation,PresentationFile} from "file:///C:/Program%20Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs";
+const dir="Weikun/weekly_update_outputs/2026-11-24";
+const deck=Presentation.create({slideSize:{width:960,height:540}});
+const s=deck.slides.add();s.background.fill="#EDF5FA";
+const title=s.shapes.add({geometry:"textbox",position:{left:48,top:38,width:864,height:49},fill:"#15334F",line:{fill:"none",width:0}});
+title.text="Warning Precision Fell Across the Test Years";
+title.text.style={typeface:"Arial",fontSize:32,bold:true,color:"#FFFFFF",verticalAlignment:"middle",insets:{left:7,right:5,top:0,bottom:0}};
+s.images.add({blob:await fs.readFile(dir+"/RF_Overall_Years_With_All_Metrics.png"),contentType:"image/png",position:{left:48,top:109,width:864,height:381.6},alt:"RF event detection and warning precision for 2021–2023 overall and each year, with average precision, mean warning lead days, and residual Moran I for horizons 1/2/3."});
+s.speakerNotes.text="Source: Weikun/random_forest_trajectory_outputs/frozen_rf_2020_test_2021_2023/metrics.csv. AP is Average Precision. Mean lead is the mean warning lead time for detected events, measured to rule-defined confirmation. Residual Moran I is reported for Days 1/2/3.";
+const preview=await deck.export({slide:s,format:"png",scale:1});
+await fs.writeFile(dir+"/RF_All_Metrics_Slide_Preview.png",new Uint8Array(await preview.arrayBuffer()));
+await(await PresentationFile.exportPptx(deck)).save(dir+"/RF_Overall_Years_With_All_Metrics.pptx");

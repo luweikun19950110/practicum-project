@@ -1,0 +1,3 @@
+Here is what we count as a successful warning or a missed event. We check the three days before an event is confirmed. On the left, the model issued a warning on March 31, and the event was confirmed on April 2. That gives two days of lead time. On the right, the event was confirmed on March 22, but the model issued no warning during the previous three days. We therefore count it as a missed event. Both events occurred. The distinction is whether the model warned us beforehand.
+
+中文讲解：先指向阴影区域，解释事件确认前的三天是预警窗口。左边3月31日发出预警，4月2日确认事件，所以提前两天。右边3月22日确认事件，但3月19到21日没有发出预警，因此是漏报。两边事件都发生了，区别在于是否提前预警。这里的确认日期指满足项目病例激增规则的日期。

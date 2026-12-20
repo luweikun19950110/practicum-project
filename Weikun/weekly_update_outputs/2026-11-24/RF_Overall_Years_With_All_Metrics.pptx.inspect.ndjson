@@ -1,0 +1,12 @@
+{"kind":"deck","id":"pr/ux63it","name":"Deck"}
+{"kind":"layout","id":"ly/cjud4zud","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/50b25wbu","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/dc76x0fe","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/k3ulwb2l","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/4ny9wrqt","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/z21wfil0","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/10ru1wj2","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/zaez77","slideIndex":0,"layout":{"id":"ly/10ru1wj2","name":"Blank"},"title":"Warning Precision Fell Across the Test Years","textShapes":1,"backgroundColor":"rgba(237,245,250,1)"}
+{"kind":"textbox","id":"sh/ex8jqho3","slideIndex":0,"position":{"left":48,"top":38,"width":864,"height":49},"text":"Warning Precision Fell Across the Test Years","geometry":"rect","fillColor":"#15334F","lineWidth":0,"style":{"fontSize":32,"typeface":"Arial","color":"#FFFFFF","bold":true,"alignment":"left"}}
+{"kind":"image","id":"im/wbih8ful","slideIndex":0,"position":{"left":48,"top":109,"width":864,"height":381.6},"name":"","alt":"RF event detection and warning precision for 2021–2023 overall and each year, with average precision, mean warning lead days, and residual Moran I for horizons 1/2/3."}
+{"kind":"notes","id":"nt/zaez77","slideIndex":0,"text":"Source: Weikun/random_forest_trajectory_outputs/frozen_rf_2020_test_2021_2023/metrics.csv. AP is Average Precision. Mean lead is the mean warning lead time for detected events, measured to rule-defined confirmation. Residual Moran I is reported for Days 1/2/3."}

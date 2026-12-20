@@ -1,0 +1,14 @@
+{"kind":"deck","id":"pr/mm1z6q","name":"Deck"}
+{"kind":"layout","id":"ly/f6dojito","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/a1s3i9sz","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/gnylov2p","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/b298fyxo","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/cz29sfm5","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/ruton2pw","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/jyh0ja9c","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/qkadxf","slideIndex":0,"layout":{"id":"ly/jyh0ja9c","name":"Blank"},"title":"The Frozen Random Forest Model Detected 83% of Events","textShapes":3,"backgroundColor":"rgba(237,245,250,1)"}
+{"kind":"textbox","id":"sh/z2dg3ilo","slideIndex":0,"position":{"left":48,"top":38,"width":864,"height":49},"text":"The Frozen Random Forest Model Detected 83% of Events","geometry":"rect","fillColor":"#15334F","lineWidth":0,"style":{"fontSize":29,"typeface":"Arial","color":"#FFFFFF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/1ofy5s3u","slideIndex":0,"position":{"left":48,"top":445,"width":864,"height":28},"text":"Residual Moran’s I measures spatial clustering of forecast errors.","geometry":"rect","lineWidth":0,"style":{"fontSize":17,"typeface":"Arial","color":"#4D627A","alignment":"left"}}
+{"kind":"textbox","id":"sh/qx4zqd47","slideIndex":0,"position":{"left":48,"top":475,"width":864,"height":25},"text":"Values are daily means by forecast horizon across the matched 585 ZIPs.","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Arial","color":"#4D627A","alignment":"left"}}
+{"kind":"table","id":"tb/l8f6t8bi","slideIndex":0,"position":{"left":48,"top":145,"width":864,"height":280},"name":"","rows":5,"cols":6,"preview":"Test period | Event detection | Warning precision | AP | Mean lead (days) | Residual Moran’s I Days 1 / 2 / 3"}
+{"kind":"notes","id":"nt/qkadxf","slideIndex":0,"text":"Source: Weikun/random_forest_trajectory_outputs/frozen_rf_2020_test_2021_2023/metrics.csv. Same frozen 2020 RF, 2021–2023 test dates and original row-standardized geographic KNN8 weights. AP abbreviates Average Precision."}

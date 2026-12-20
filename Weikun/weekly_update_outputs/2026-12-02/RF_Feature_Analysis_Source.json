@@ -1,0 +1,60 @@
+{
+  "checkpoint_date": "2020-12-23",
+  "horizons": [
+    1,
+    2,
+    3
+  ],
+  "aggregation": "Equal mean of normalized impurity importance from the three saved forests",
+  "two_averages_share": 0.9530222858948171,
+  "top_features": [
+    {
+      "feature": "cases_mean_7d",
+      "mean_importance": 0.7792154641103067,
+      "day_1_importance": 0.8419213356433027,
+      "day_2_importance": 0.7642245647935979,
+      "day_3_importance": 0.7315004918940196
+    },
+    {
+      "feature": "cases_mean_14d",
+      "mean_importance": 0.17380682178451035,
+      "day_1_importance": 0.11424864068675263,
+      "day_2_importance": 0.18931443308942003,
+      "day_3_importance": 0.21785739157735837
+    },
+    {
+      "feature": "case_rate_7d_per_100k",
+      "mean_importance": 0.007359661786952128,
+      "day_1_importance": 0.005807875357365106,
+      "day_2_importance": 0.007993009376828621,
+      "day_3_importance": 0.008278100626662656
+    },
+    {
+      "feature": "case_rate_14d_per_100k",
+      "mean_importance": 0.006544438977828165,
+      "day_1_importance": 0.005375437682178282,
+      "day_2_importance": 0.0067032145236910045,
+      "day_3_importance": 0.007554664727615209
+    },
+    {
+      "feature": "nj_covid_pressure_7d",
+      "mean_importance": 0.005067362980661687,
+      "day_1_importance": 0.004358509358799598,
+      "day_2_importance": 0.0049683473236392,
+      "day_3_importance": 0.005875232259546262
+    },
+    {
+      "feature": "nj_covid_pressure_14d",
+      "mean_importance": 0.003835434989029829,
+      "day_1_importance": 0.004313069207022982,
+      "day_2_importance": 0.0033547976607354916,
+      "day_3_importance": 0.0038384380993310143
+    }
+  ],
+  "checkpoint_sha256": {
+    "rf_2020-12-23_h1.joblib": "77e65a10c7d3141f5e9ccbef279364a34816b20926dbe89be7a1a2bb1076f64d",
+    "rf_2020-12-23_h2.joblib": "65985b8bac728aa736515dd767a215a0d33bb8c6c128cc40a0f62724c0404c52",
+    "rf_2020-12-23_h3.joblib": "5049c41b7d8a18a6486c1a86213a72f3bfa57ea90995953b875043f6e9afa123"
+  },
+  "interpretation": "Training split importance for case-count forecasts. Correlated predictors can share credit. It is not a causal effect or a percentage change in predictive accuracy."
+}
